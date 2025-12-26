@@ -1,0 +1,13 @@
+name: Scheduled Automation Task
+
+on:
+  schedule:
+    - cron: "0 12 * * *"   # Runs every day at 12:00 UTC
+
+jobs:
+  scheduled-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Run scheduled task
+        run: echo "Scheduled task is running"
